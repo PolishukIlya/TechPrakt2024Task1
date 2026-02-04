@@ -1,6 +1,6 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
+    background-color: #e6f0ff;
     padding: 20px;
 }
 
@@ -15,7 +15,7 @@ h1 {
 }
 
 .news img {
-    width: 200px;
+    width: 250px;
     display: block;
     margin-bottom: 10px;
 }
